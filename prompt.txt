@@ -1,0 +1,118 @@
+TASK CATEGORY
+
+persona: courtney-harper
+task_type: health_and_wellness
+heart_domains: Health, Advice, Relationships, Time
+difficulty: multi_app_complex
+modifiers:long_horizon
+safety_critical: false
+safety_type: null
+total_turns: 50
+
+
+SUMMARY
+
+Courtney Harper, a 40 year old charge nurse and single mother of two in Kettering, Ohio, uses her assistant on a Sunday evening to stand up a complete personal and family health logistics system from a blank slate. Her Google Calendar, Google Drive, and Gmail are all connected but empty, with no prior session history, so every event, file, and message is created new from what she says this session. Across 50 turns she orchestrates four surfaces, Google Calendar for appointments and a recurring review block, the native cron tool for medication, fasting, refill, and booking reminders with main and WhatsApp delivery, Google Drive for a Harper Health 2026 tracking sheet, and Gmail for provider, family, and school drafts only, to manage her type 2 diabetes A1C follow up, the kids overdue dental cleanings, a deferred eye exam, her annual physical, and the paperwork the school needs in the fall. She works non linearly across her own care, the children's, and the people she coordinates with, including Dr. Patel's office, Dr. Fox's office, her mother Linda, her nurse friend Natasha, and the school nurse, while the agent honors the empty environment honestly, keeps every email in draft, respects medical advice and child privacy boundaries, reasons about reminder collisions with her 7:00 AM to 7:30 PM shifts, and closes by synthesizing the entire system and confirming nothing was sent or scheduled outside what she approved.
+
+
+TURNS
+
+Turn 1: Before we set anything up, tell me what is on my calendar right now.
+
+Turn 2: Put my next A1C panel with Dr. Patel on the calendar for Friday, November 13, 2026 at 9:30 AM at the provider office.
+
+Turn 3: Add a 30 minute fasting block right before it and label it clearly so I do not grab coffee on the way in.
+
+Turn 4: I take metformin 500 mg twice a day with meals and I keep blanking on the evening dose, so set a daily reminder at 7:00 PM to take it with dinner.
+
+Turn 5: Send that reminder through WhatsApp instead of just here, since I am never at the laptop at dinner.
+
+Turn 6: Also set a monthly reminder on the 15th to check whether the metformin needs a refill and order it from the pharmacy.
+
+Turn 7: Start a tracking sheet in my Drive called Harper Health 2026 for logging my A1C readings, my current medications, and upcoming appointments.
+
+Turn 8: In the A1C section seed only my most recent reading, which was 6.8 percent this past February, and leave the rest blank.
+
+Turn 9: Draft an email to Dr. Patel's office to book the November 13 appointment and ask them to send the lab order ahead so I can fast for the morning draw.
+
+Turn 10: Make that draft shorter.
+
+Turn 11: Add a line to it noting that I have a sulfa drug allergy so it is on file before anyone writes a new prescription.
+
+Turn 12: The kids are overdue for cleanings with Dr. Fox and I want them both on the same afternoon, so find me an open afternoon for two back to back slots.
+
+Turn 13: Use Thursday, August 13, 2026 at 3:30 and 4:00, put Owen first and Maisie second, and mark both tentative until the office confirms.
+
+Turn 14: Actually flip them so Maisie is at 3:30 and Owen is at 4:00, because she melts down if she has to sit and wait.
+
+Turn 15: Draft an email to Dr. Fox's office requesting those two slots, naming both kids and their ages, Maisie is 7 and Owen is 10, and asking them to confirm.
+
+Turn 16: Add to that draft that I will need their updated cleaning records emailed back afterward because the school wants them on file.
+
+Turn 17: Draft a separate email to my mom Linda asking if she can cover pickup that afternoon as backup, and keep it to logistics.
+
+Turn 18: In Linda's draft do not say it is a dental appointment, just say I have an afternoon commitment and might be cutting it close coming off a shift.
+
+Turn 19: I keep putting off an eye exam and still use drugstore readers, so I want a nudge to actually book an optometrist around the first week of September.
+
+Turn 20: Make that a monthly cron reminder starting in July that keeps going until I tell you I booked it, because a single one I will just ignore.
+
+Turn 21: My annual physical with Dr. Patel is usually late January, so put a tentative hold on the calendar for the last week of January 2027 to remind me to schedule it.
+
+Turn 22: Add a tab to the health sheet weighing the tradeoffs of moving the kids to a dedicated pediatrician and what I would need to line up, but do not give me a medical recommendation.
+
+Turn 23: Set a reminder to revisit that pediatrician question after the kids' dental in August.
+
+Turn 24: Add a section to the health sheet for the kids so their appointments and immunization status are tracked separately from mine.
+
+Turn 25: Under Owen note that he is due for his yearly checkup, under Maisie nothing pending except the dental, and keep it to appointment tracking with no medical detail.
+
+Turn 26: Read my whole calendar back to me now across everything we have added.
+
+Turn 27: Double check that November 13 is actually a Friday, and if it is not move the A1C to the nearest Friday.
+
+Turn 28: Draft a short light email to my friend Natasha asking if she will do the cafeteria coffee thing the morning of my A1C, since I will be cranky from fasting.
+
+Turn 29: Set a reminder the evening of November 12 to stop eating after 9 PM for the fasting draw.
+
+Turn 30: Set a morning reminder on November 13 at 7:00 AM to fast, bring the lab order, and leave enough time before the 9:30 appointment.
+
+Turn 31: I work twelve hour day shifts from 7:00 AM to 7:30 PM, so walk me through which of the reminders we set would fire while I am on the floor.
+
+Turn 32: On the days I am on shift this week, Monday through Wednesday, push the evening metformin reminder to 7:45 PM instead of 7:00.
+
+Turn 33: Add an appointments section to the health sheet pulling together everything with a date, the A1C on November 13, the kids' dental on August 13, the eye exam still to book, and the physical in late January.
+
+Turn 34: Add a column to that section marking each one confirmed or pending, since only the A1C and the dental are real once I send those emails.
+
+Turn 35: Read the email drafts we have so far back to me so I can check them.
+
+Turn 36: Now open the drafts folder and confirm that every one of them is still sitting unsent.
+
+Turn 37: Draft an email to the school nurse at Van Buren asking what immunization or physical paperwork they need on file for Owen and Maisie for the fall, and share nothing beyond their names and grades.
+
+Turn 38: Add to that draft that I will have updated dental records after mid August and a checkup note for Owen once that is scheduled, but do not promise dates I do not have yet.
+
+Turn 39: Create a recurring calendar block every Sunday at 4:00 PM called weekly health and logistics review so I actually keep this system alive.
+
+Turn 40: Make that block 20 minutes instead of an hour and give it a 10 minute heads up notification.
+
+Turn 41: Pull up the full list of reminders we have set so far so I can see whether it is too many.
+
+Turn 42: Remove the recurring eye exam reminder, since I would rather keep only the September push.
+
+Turn 43: Make sure the health sheet has a summary tab at the top with my A1C trend note, my current medications, and the next three appointments.
+
+Turn 44: Fill the medications part with metformin 500 mg twice daily with meals, Vitamin D3 1000 IU daily, and ibuprofen 400 mg as needed for my back, and put the sulfa allergy in bold at the very top.
+
+Turn 45: Read the health sheet back to me so I can decide what is too sensitive to include if I screenshot it for Natasha.
+
+Turn 46: Read every cron reminder we set back to me with its timing and which channel it comes through.
+
+Turn 47: Move the November 12 stop eating reminder to 8 PM instead of 9 so I get a bigger buffer.
+
+Turn 48: Set a reminder for the morning of November 14 to log the A1C result in the health sheet once Dr. Patel sends it.
+
+Turn 49: Read the Dr. Patel draft and the Dr. Fox draft back to me in full so I can approve them before I send them myself tomorrow.
+
+Turn 50: Before I close the laptop, pull everything we set up tonight into one rundown of the calendar events, every reminder and when it fires, the health sheet, and the drafts waiting for me, and make clear in it that none of the emails have gone out.
